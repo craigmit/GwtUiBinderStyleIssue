@@ -1,0 +1,26 @@
+<!DOCTYPE ui:UiBinder SYSTEM "http://dl.google.com/gwt/DTD/xhtml.ent">
+<ui:UiBinder
+        xmlns:ui="urn:ui:com.google.gwt.uibinder"
+        xmlns:g="urn:import:com.google.gwt.user.client.ui">
+
+    <!--
+    <ui:style>
+        .header {
+            color: red;
+        }
+    </ui:style>
+    -->
+
+    <g:HTMLPanel>
+
+        <!--
+        <div class="{style.header}">
+            Got style, ayyyy!
+        </div>
+        -->
+
+        <div>
+            No style
+        </div>
+    </g:HTMLPanel>
+</ui:UiBinder>

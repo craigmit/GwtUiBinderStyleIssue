@@ -1,0 +1,11 @@
+/.idea/
+/test-client/target/
+/test-server/target/
+/target/
+/local_db/
+/drift-team.iml
+
+# Eclipse-specific files
+.classpath
+.project
+.settings/
